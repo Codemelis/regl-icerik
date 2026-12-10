@@ -10,12 +10,22 @@
       "metin": "Dünya Sağlık Örgütü, regl sağlığı hakkında belirtiler, eğitim ve sağlık hizmetleriyle ilgili bir bilgi notu yayımlıyor."
     },
     {
-      "baslik": "Okullarda regl sağlığı",
-      "metin": "Dünya Sağlık Örgütü ve UNICEF, okullarda regl sağlığı ve hijyen imkanlarını ayrıca inceleyen bir rapor yayımladı."
-    },
-    {
       "baslik": "Genel öneri",
       "metin": "Döngünüzde belirgin bir değişiklik, uzun süren ağrı ya da alışılmadık kanama fark ederseniz bir sağlık uzmanına danışmanız iyi olur."
+    }
+  ],
+  "raporlar": [
+    {
+      "baslik": "Regl sağlığı ve insan hakları",
+      "tarih": "22 Haziran 2022",
+      "ozet": "Dünya Sağlık Örgütü, regl sağlığının bir hijyen konusu değil, sağlık ve insan hakları konusu olarak ele alınmasını çağırdı.",
+      "kaynak": "who.int/news/item/22-06-2022-who-statement-on-menstrual-health-and-rights"
+    },
+    {
+      "baslik": "Okullarda su, sanitasyon ve regl sağlığı",
+      "tarih": "27 Mayıs 2024",
+      "ozet": "UNICEF ve Dünya Sağlık Örgütü, okullardaki su, sanitasyon ve hijyen durumunu inceleyen raporda ilk kez regl sağlığına ayrı bir bölüm ekledi.",
+      "kaynak": "unicef.org/press-releases/10-fast-facts-menstrual-health-schools"
     }
   ]
 }
