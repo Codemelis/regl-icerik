@@ -27,5 +27,27 @@
       "ozet": "UNICEF ve Dünya Sağlık Örgütü, okullardaki su, sanitasyon ve hijyen durumunu inceleyen raporda ilk kez regl sağlığına ayrı bir bölüm ekledi.",
       "kaynak": "unicef.org/press-releases/10-fast-facts-menstrual-health-schools"
     }
+  ],
+  "rehber": [
+    {
+      "baslik": "Regl nedir?",
+      "metin": "Regl, rahim iç tabakasının dökülmesiyle oluşan doğal bir süreçtir. Kanamanın ilk gününü döngünün başlangıcı olarak kabul ederiz."
+    },
+    {
+      "baslik": "Döngü nasıl takip edilir?",
+      "metin": "Her kanamanın ilk gününü uygulamaya kaydetmeniz yeterlidir. Birkaç döngü kaydettikçe ortalama döngü süreniz daha net görünür."
+    },
+    {
+      "baslik": "Döngü uzunluğu neden değişir?",
+      "metin": "Normal bir döngü 21 ile 35 gün arasında değişebilir. Yeni başlayanlarda ilk birkaç döngü düzensiz olabilir, bu çoğu zaman normaldir."
+    },
+    {
+      "baslik": "Hijyen ve ürün seçimi",
+      "metin": "Ped, tampon ya da menstrüel kap gibi farklı seçenekler vardır. Hangisinin size uygun olduğunu zamanla deneyerek bulabilirsiniz."
+    },
+    {
+      "baslik": "Ne zaman bir uzmana danışmalısınız?",
+      "metin": "Kanama 7 günden uzun sürüyorsa, çok fazla kanama oluyorsa, ağrı günlük yaşamınızı engelliyorsa ya da döngünüzde belirgin bir değişiklik fark ederseniz bir sağlık uzmanına başvurun."
+    }
   ]
 }
